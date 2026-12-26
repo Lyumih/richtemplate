@@ -1,6 +1,6 @@
 {
   "name": "company_template_app",
-  "version": "0.0.20261225142542",
+  "version": "0.0.20261226135343",
   "exports": {
     "node": {
       "import": "./node.mjs",
